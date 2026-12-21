@@ -24,8 +24,10 @@ export interface LanguageEntry {
 export class CertificationsComponent {
   certs: CertEntry[] = [
     { id: 'anthropic1', name: 'Anthropic Academy Claude Certified Associate – Foundations', inProgress: true },
+{ id: 'awsCloudAssociate',   name: 'AWS Cloud Associate', inProgress: true },
+{ id: 'angularL2CD',   name: 'Level 3 - Senior Angular Developer - Certificates.dev', inProgress: true },
     { id: 'gh300',       name: 'GitHub GH-300',  inProgress: true  },
-    { id: 'angularL2CD',   name: 'Mid-Level Angular Developer - Certificates.dev', year: '2026', inProgress: true },
+    { id: 'angularL2CD',   name: 'Mid-Level Angular Developer - Certificates.dev', year: '2026', inProgress: false },
     { id: 'spring',      name: 'Spring Certified Professional 2024 — 2V0-72.22', year: '2026',                   inProgress: false },
     { id: 'awsCloudPractitioner',   name: 'AWS Cloud Practitioner', year: '2026', inProgress: false },
     { id: 'angularL1CD',   name: 'Junior Angular Developer - Certificates.dev', year: '2026', inProgress: false },
