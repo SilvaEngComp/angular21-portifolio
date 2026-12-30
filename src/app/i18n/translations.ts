@@ -168,4 +168,11 @@ Além da tecnologia, estou comprometido em evoluir como líder — desenvolvendo
   'degrees.ufrb.institution': { en: 'Federal University of Recôncavo da Bahia', pt: 'Universidade Federal do Recôncavo da Bahia' },
   'degrees.ufrb.degree': { en: 'Bachelor · Computer Engineering', pt: 'Bacharelado · Engenharia de Computação' },
   'degrees.ufrb.summary': { en: 'TCC: stress level identification using ECG signal processing and machine learning algorithms.', pt: 'TCC: identificação do nível de estresse por meio de processamento de sinais de ECG e algoritmos de aprendizado de máquina.' },
+  'certification.label.title': { en: 'Certifications', pt: 'Certificações' },
+  'certification.label.progress': { en: 'In Progress', pt: 'Em Progresso' },
+  'certification.type.market': { en: 'Market Certifications', pt: 'Certificações de Mercado' },
+  'certification.type.ai': { en: 'AI Certifications', pt: 'Certificações de IA' },
+  'certification.type.industry': { en: 'Industry Certifications', pt: 'Certificações de Industria' },
+  'certification.type.free': { en: 'Free Certifications', pt: 'Certificações Livres' },
+  'language.label': { en: 'Languages', pt: 'Linguagens' },
 };
