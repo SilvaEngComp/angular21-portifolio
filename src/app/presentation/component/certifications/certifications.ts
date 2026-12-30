@@ -2,19 +2,8 @@ import { Component } from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
 import { ScrollRevealDirective } from '../../directive/scroll-reveal.directive';
 import { TranslatePipe } from '../../../i18n/translate.pipe';
-
-export interface CertEntry {
-  id: string;
-  name: string;
-  year?: string;
-  inProgress: boolean;
-}
-
-export interface LanguageEntry {
-  name: string;
-  level: string;
-  flag: string;
-}
+import { CertEntry } from '../../../domain/interfaces/i-cert-entry.interface';
+import { LanguageEntry } from '../../../domain/interfaces/i-language-entry.interface';
 
 @Component({
   selector: 'app-certifications',
@@ -24,7 +13,6 @@ export interface LanguageEntry {
 })
 export class CertificationsComponent {
   marketCerts: CertEntry[] = [
-
     { id: 'awsCloudAssociate', name: 'AWS Cloud Associate', inProgress: true },
     {
       id: 'angularL2CD',
@@ -68,12 +56,12 @@ export class CertificationsComponent {
   ];
 
   aiCerts: CertEntry[] = [
-     {
+    {
       id: 'anthropic1',
       name: 'Anthropic Academy Claude Certified Associate – Foundations',
       inProgress: true,
     },
-     { id: 'gh300', name: 'GitHub GH-300', inProgress: true },
+    { id: 'gh300', name: 'GitHub GH-300', inProgress: true },
     {
       id: 'OpenAIFoundations',
       name: 'AI Foundations by OpenAI Academy',
@@ -100,10 +88,8 @@ export class CertificationsComponent {
       year: '2025',
       inProgress: false,
     },
-
   ];
   freeCerts: CertEntry[] = [
-
     {
       id: 'angularIntermediateHR',
       name: 'Angular (Intermidiate) Developer - Hacker Rank',
@@ -148,9 +134,24 @@ export class CertificationsComponent {
     },
   ];
   industryCerts: CertEntry[] = [
-    { id: 'cardsL2', name: 'Capgemini L2 Industry Certification - Global Banking, Capgemini', year: '2026', inProgress: false },
-    { id: 'cardsL1', name: 'Level 1: Beginners Modules for Cards, Next', year: '2026', inProgress: false },
-    { id: 'banking1', name: 'Capgemini L1 Industry Certification - Global Banking, Capgemini', year: '2026', inProgress: false },
+    {
+      id: 'cardsL2',
+      name: 'Capgemini L2 Industry Certification - Global Banking, Capgemini',
+      year: '2026',
+      inProgress: false,
+    },
+    {
+      id: 'cardsL1',
+      name: 'Level 1: Beginners Modules for Cards, Next',
+      year: '2026',
+      inProgress: false,
+    },
+    {
+      id: 'banking1',
+      name: 'Capgemini L1 Industry Certification - Global Banking, Capgemini',
+      year: '2026',
+      inProgress: false,
+    },
     { id: 'aspiring', name: 'Aspiring Architecture — L0', year: '2025', inProgress: false },
   ];
 
