@@ -1,20 +1,11 @@
 import { Component } from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
 import { ScrollRevealDirective } from '../../directive/scroll-reveal.directive';
+import { StackCategory } from '../../../domain/interfaces/i-stack-category.interface';
 
-export interface StackItem {
-  name: string;
-  iconUrl: string;
-  years?: string;
-}
 
-export interface StackCategory {
-  id: string;
-  label: string;
-  icon: string;
-  iconClass: string;
-  items: StackItem[];
-}
+
+
 
 @Component({
   selector: 'app-stacks',

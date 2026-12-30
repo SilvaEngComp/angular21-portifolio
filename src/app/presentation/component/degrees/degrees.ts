@@ -2,16 +2,7 @@ import { Component } from '@angular/core';
 import { MatIconModule } from '@angular/material/icon';
 import { TranslatePipe } from '../../../i18n/translate.pipe';
 import { ScrollRevealDirective } from '../../directive/scroll-reveal.directive';
-
-export interface EducationEntry {
-  id: string;
-  institution: string;
-  degree: string;
-  date: string;
-  summary: string;
-  logo?: string;
-  fallbackIcon: string;
-}
+import { EducationEntry } from '../../../domain/interfaces/i-education-entry.interface';
 
 @Component({
   selector: 'app-degrees',
